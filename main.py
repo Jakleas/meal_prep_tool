@@ -14,7 +14,7 @@ class Ingredient:
   raw: Nutrition
   cooked: Nutrition | None = None
 
-def nutrition_per_gram(serting_grams: float, calories: float, protein: float, fat: float, carbs: float, fiber: float) -> Nutrition:
+def nutrition_per_gram(serving_grams: float, calories: float, protein: float, fat: float, carbs: float, fiber: float) -> Nutrition:
   if serving_grams <= 0:
     raise ValueError("serving grams must be greater than zero")
 
