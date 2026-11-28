@@ -42,7 +42,8 @@ print(chicken_nutrition)
 
 chicken = Ingredient(
     name="Chicken Breast",
-    raw=chicken_nutrition
+    raw=chicken_nutrition,
+    cooked = None
   )
 print(chicken)
 
