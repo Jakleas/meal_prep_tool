@@ -3,7 +3,7 @@ from dataclasses import dataclass
 @dataclass
 class Nutrition:
   calories: float
-  protien: float
+  protein: float
   fat: float
   carbs: float
   fiber: float
